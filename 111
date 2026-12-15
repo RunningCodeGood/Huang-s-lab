@@ -1,0 +1,11 @@
+2.12 Legacy PNFP Non-Bonus Compensation
+2.12.1 Background
+The average pay model (Sections 2.1–2.10) is developed on legacy SNV data. Management has indicated that future compensation practices are expected to align with the legacy PNFP and legacy SNV compensation frameworks. Historically, legacy PNFP average non-bonus compensation per employee has exceeded that of legacy SNV. Legacy PNFP non-bonus compensation is therefore derived from the legacy SNV forecast through a historical spread assumption.
+2.12.2 Historical Spread Analysis
+The quarterly difference between legacy PNFP and legacy SNV average non-bonus compensation per employee, PmS = PNFP_Avg − SNV_Avg, was smoothed using a trailing four-quarter average (T4A_PmS). Over the historical period, T4A_PmS remained below $5,523 in 95 percent of quarters (95th percentile = $5,523), as shown in Figure 2.3.
+[Figure 2.3 – Average Non-Bonus Compensation per Employee: SNV_Avg, PNFP_Avg, and T4A_PmS]
+2.12.3 Assumption
+PNFP_Avg(t) = SNV_Avg(t) + $5,523
+The four-quarter average smooths quarterly volatility in the spread, and the use of an upper percentile results in a higher projected non-bonus expense, which is conservative with respect to PPNR. The same spread is applied under Baseline and Stress scenarios.
+2.12.4 Limitations
+A fixed spread assumes the historical PNFP–SNV pay relationship persists after the 2026 merger and the integration of compensation frameworks. This is mitigated by the conservative upper-percentile calibration and by monitoring the spread against post-merger actuals, with reassessment as combined data accumulate.
